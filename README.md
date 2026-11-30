@@ -30,10 +30,10 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/-Data_Analytics-DC2626?style=flat-square&labelColor=0A0A0A" />
-<img src="https://img.shields.io/badge/-Business_Intelligence-B91C1C?style=flat-square&labelColor=0A0A0A" />
-<img src="https://img.shields.io/badge/-AI%2FML_Data-EF4444?style=flat-square&labelColor=0A0A0A" />
-<img src="https://img.shields.io/badge/-Python-991B1B?style=flat-square&labelColor=0A0A0A" />
+<img src="https://img.shields.io/badge/-Data_Analytics-DC2626?style=flat-square" />
+<img src="https://img.shields.io/badge/-Business_Intelligence-B91C1C?style=flat-square" />
+<img src="https://img.shields.io/badge/-AI%2FML_Data-EF4444?style=flat-square" />
+<img src="https://img.shields.io/badge/-Python-991B1B?style=flat-square" />
 
 </div>
 
@@ -68,7 +68,10 @@ Entry-level **Data Analyst** with hands-on experience in AI/ML data annotation, 
 
 **Languages and Libraries**
 
-<img src="https://skillicons.dev/icons?i=py,cpp,numpy,pandas,sklearn&theme=dark" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=py,cpp,sklearn&theme=dark" alt="Languages" />
+
+![NumPy](https://img.shields.io/badge/NumPy-DC2626?style=for-the-badge&logo=numpy&logoColor=white&labelColor=0A0A0A)
+![Pandas](https://img.shields.io/badge/Pandas-B91C1C?style=for-the-badge&logo=pandas&logoColor=white&labelColor=0A0A0A)
 
 **Visualization and BI**
 
@@ -76,6 +79,7 @@ Entry-level **Data Analyst** with hands-on experience in AI/ML data annotation, 
 ![Tableau](https://img.shields.io/badge/Tableau-B91C1C?style=for-the-badge&logo=tableau&logoColor=white&labelColor=0A0A0A)
 ![Excel](https://img.shields.io/badge/Excel-EF4444?style=for-the-badge&logo=microsoftexcel&logoColor=white&labelColor=0A0A0A)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-991B1B?style=for-the-badge&logo=plotly&logoColor=white&labelColor=0A0A0A)
+![Seaborn](https://img.shields.io/badge/Seaborn-DC2626?style=for-the-badge&logoColor=white&labelColor=0A0A0A)
 
 **Databases, Frontend and Tooling**
 
@@ -89,12 +93,12 @@ Entry-level **Data Analyst** with hands-on experience in AI/ML data annotation, 
 
 | Domain | Proficiency | Details |
 |:--|:--|:--|
-| Data Annotation | ![Professional](https://img.shields.io/badge/Professional-DC2626?style=flat-square&labelColor=0A0A0A) | Labeling AI/ML training data, guideline adherence, review and validation |
-| Machine Learning | ![Intermediate](https://img.shields.io/badge/Intermediate-B91C1C?style=flat-square&labelColor=0A0A0A) | Decision Tree, Random Forest, Logistic Regression, Scikit-learn |
-| Feature Engineering | ![Intermediate](https://img.shields.io/badge/Intermediate-B91C1C?style=flat-square&labelColor=0A0A0A) | Cleaning, transformation, encoding with Pandas and NumPy |
-| Data Visualization | ![Intermediate](https://img.shields.io/badge/Intermediate-B91C1C?style=flat-square&labelColor=0A0A0A) | Power BI, Tableau, Excel, Matplotlib, Seaborn |
-| Deep Learning | ![Foundational](https://img.shields.io/badge/Foundational-991B1B?style=flat-square&labelColor=0A0A0A) | ANN, CNN, RNN, LSTM fundamentals |
-| SQL and Databases | ![Intermediate](https://img.shields.io/badge/Intermediate-B91C1C?style=flat-square&labelColor=0A0A0A) | Extraction, filtering, aggregation with SQL and MySQL |
+| Data Annotation | ![Professional](https://img.shields.io/badge/-Professional-DC2626?style=flat-square) | Labeling AI/ML training data, guideline adherence, review and validation |
+| Machine Learning | ![Intermediate](https://img.shields.io/badge/-Intermediate-B91C1C?style=flat-square) | Decision Tree, Random Forest, Logistic Regression, Scikit-learn |
+| Feature Engineering | ![Intermediate](https://img.shields.io/badge/-Intermediate-B91C1C?style=flat-square) | Cleaning, transformation, encoding with Pandas and NumPy |
+| Data Visualization | ![Intermediate](https://img.shields.io/badge/-Intermediate-B91C1C?style=flat-square) | Power BI, Tableau, Excel, Matplotlib, Seaborn |
+| Deep Learning | ![Foundational](https://img.shields.io/badge/-Foundational-991B1B?style=flat-square) | ANN, CNN, RNN, LSTM fundamentals |
+| SQL and Databases | ![Intermediate](https://img.shields.io/badge/-Intermediate-B91C1C?style=flat-square) | Extraction, filtering, aggregation with SQL and MySQL |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:DC2626,100:000000&height=3&section=header" width="100%" alt="divider" />
 
