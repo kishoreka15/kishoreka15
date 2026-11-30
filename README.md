@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:7F1D1D,100:DC2626&height=260&section=header&text=KISHORE%20M&fontSize=70&fontColor=FFFFFF&fontAlignY=42&desc=Data%20Analyst%20%7C%20AI%2FML%20Data%20Specialist&descSize=20&descAlignY=65&animation=twinkling" width="100%" alt="header" />
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/kishoreka15">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=EF4444&center=true&vCenter=true&width=800&height=50&lines=Turning+Raw+Data+into+Decisions;Python+%7C+SQL+%7C+Power+BI+%7C+Tableau+%7C+Excel;Ensuring+Data+Quality+for+Production+ML+at+Dataclap;Building+Dashboards+That+Tell+the+Story" alt="Typing SVG" />
 </a>
 
@@ -12,13 +12,13 @@
 ![CGPA](https://img.shields.io/badge/CGPA-7.3-EF4444?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=0A0A0A)
 ![Location](https://img.shields.io/badge/Coimbatore-India-991B1B?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0A0A0A)
 
-<a href="https://YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/Portfolio-Visit-DC2626?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-B91C1C?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A" alt="LinkedIn" /></a>
+<a href="https://portfolioforkishore.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit-DC2626?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/kishore-m-aa4aa9353"><img src="https://img.shields.io/badge/LinkedIn-Connect-B91C1C?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A" alt="LinkedIn" /></a>
 <a href="mailto:mkishore182005@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EF4444?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A" alt="Email" /></a>
-<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-Follow-991B1B?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A" alt="GitHub" /></a>
+<a href="https://github.com/kishoreka15"><img src="https://img.shields.io/badge/GitHub-Follow-991B1B?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A" alt="GitHub" /></a>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=DC2626&style=for-the-badge&labelColor=0A0A0A" alt="Views" />
-<img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=for-the-badge&logo=github&color=B91C1C&labelColor=0A0A0A" alt="Followers" />
+<img src="https://komarev.com/ghpvc/?username=kishoreka15&label=Profile+Views&color=DC2626&style=for-the-badge&labelColor=0A0A0A" alt="Views" />
+<img src="https://img.shields.io/github/followers/kishoreka15?label=Followers&style=for-the-badge&logo=github&color=B91C1C&labelColor=0A0A0A" alt="Followers" />
 
 </div>
 
@@ -120,7 +120,7 @@ Interactive Excel dashboard analyzing employee performance, attrition, and salar
 | **Performance** | Slicer-driven interactive filtering |
 | **Security** | Validated source data with consistent definitions |
 | **Impact** | KPI views supporting workforce planning decisions |
-| **Repository** | [github.com/YOUR_USERNAME/hr-data-analysis-dashboard](https://github.com/YOUR_USERNAME/hr-data-analysis-dashboard) |
+| **Repository** | [GitHub Repository](https://github.com/kishoreka15) |
 
 Turns raw HR records into clear KPIs so stakeholders can explore attrition drivers, salary distribution, and performance patterns.
 
@@ -140,7 +140,7 @@ Power BI dashboard analyzing crop yield against rainfall, temperature, and soil 
 | **Performance** | Cross-filtering visuals across yield and climate factors |
 | **Security** | Cleaned, standardized input data |
 | **Impact** | Insights guiding crop selection and irrigation planning |
-| **Repository** | [github.com/YOUR_USERNAME/smart-farming-dashboard](https://github.com/YOUR_USERNAME/smart-farming-dashboard) |
+| **Repository** | [GitHub Repository](https://github.com/kishoreka15) |
 
 Models the link between environmental conditions and crop output, making agronomic decisions easier to justify with data.
 
@@ -160,7 +160,7 @@ End-to-end ML pipeline with an HTML/CSS frontend for user input and price predic
 | **Performance** | Compared Decision Tree, Random Forest, Logistic Regression |
 | **Security** | Input handling between frontend and model backend |
 | **Impact** | Working user-facing prediction application |
-| **Repository** | [github.com/YOUR_USERNAME/house-price-prediction](https://github.com/YOUR_USERNAME/house-price-prediction) |
+| **Repository** | [House Price Prediction](https://github.com/kishoreka15/house-price-prediction) |
 
 Covers preprocessing, feature engineering, training, evaluation, and backend integration with a simple web interface.
 
@@ -180,7 +180,7 @@ VR/AR learning platform with AI-powered virtual lab assistance for engineering e
 | **Performance** | Interactive AR features for hands-on learning |
 | **Security** | Guided, structured lab interactions |
 | **Impact** | More accessible engineering lab practice |
-| **Repository** | [github.com/YOUR_USERNAME/sincet-vr-learning](https://github.com/YOUR_USERNAME/sincet-vr-learning) |
+| **Repository** | [SINCET VR Learning](https://github.com/kishoreka15/SINCET-VR-LAB) |
 
 Designed the platform and implemented interactive AR features across several department lab modules.
 
@@ -192,9 +192,9 @@ Designed the platform and implemented interactive AR features across several dep
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=600&color=EF4444&center=true&vCenter=true&repeat=false&width=500&height=50&lines=Experience" alt="Experience" />
 </div>
 
-### Data Annotation Specialist &nbsp;|&nbsp; Dataclap
+### Data Annotation Specialist | Dataclap
 
-`July 2026 – Present` &nbsp;·&nbsp; Coimbatore, India
+`July 2026 – Present` · Coimbatore, India
 
 Working with datasets that feed production ML models, ensuring quality and consistency across the pipeline.
 
@@ -208,9 +208,9 @@ Working with datasets that feed production ML models, ensuring quality and consi
 
 <br/>
 
-### Data Science Intern &nbsp;|&nbsp; Pantech eLearning Pvt. Ltd.
+### Data Science Intern | Pantech eLearning Pvt. Ltd.
 
-`June 2025 – August 2025` &nbsp;·&nbsp; Chennai, India
+`June 2025 – August 2025` · Chennai, India
 
 32-day internship covering Python, NumPy, Pandas, and core ML algorithms.
 
@@ -272,10 +272,10 @@ Working with datasets that feed production ML models, ensuring quality and consi
 
 <div align="center">
 
-<a href="https://leetcode.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/LeetCode-Profile-DC2626?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0A0A0A" alt="LeetCode" /></a>
-<a href="https://www.geeksforgeeks.org/user/YOUR_USERNAME"><img src="https://img.shields.io/badge/GeeksforGeeks-Profile-B91C1C?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=0A0A0A" alt="GeeksforGeeks" /></a>
-<a href="https://www.hackerrank.com/profile/YOUR_USERNAME"><img src="https://img.shields.io/badge/HackerRank-Profile-EF4444?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=0A0A0A" alt="HackerRank" /></a>
-<a href="https://www.codechef.com/users/YOUR_USERNAME"><img src="https://img.shields.io/badge/CodeChef-Profile-991B1B?style=for-the-badge&logo=codechef&logoColor=white&labelColor=0A0A0A" alt="CodeChef" /></a>
+<a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-Profile-DC2626?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0A0A0A" alt="LeetCode" /></a>
+<a href="https://www.geeksforgeeks.org/"><img src="https://img.shields.io/badge/GeeksforGeeks-Profile-B91C1C?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=0A0A0A" alt="GeeksforGeeks" /></a>
+<a href="https://www.hackerrank.com/"><img src="https://img.shields.io/badge/HackerRank-Profile-EF4444?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=0A0A0A" alt="HackerRank" /></a>
+<a href="https://www.codechef.com/"><img src="https://img.shields.io/badge/CodeChef-Profile-991B1B?style=for-the-badge&logo=codechef&logoColor=white&labelColor=0A0A0A" alt="CodeChef" /></a>
 
 </div>
 
@@ -287,12 +287,12 @@ Working with datasets that feed production ML models, ensuring quality and consi
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&border_color=7F1D1D&bg_color=0A0A0A&title_color=EF4444&icon_color=DC2626&text_color=E5E5E5&ring_color=DC2626&count_private=true" alt="Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&border_color=7F1D1D&bg_color=0A0A0A&title_color=EF4444&text_color=E5E5E5" alt="Top Languages" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=kishoreka15&show_icons=true&border_color=7F1D1D&bg_color=0A0A0A&title_color=EF4444&icon_color=DC2626&text_color=E5E5E5&ring_color=DC2626&count_private=true" alt="Stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kishoreka15&layout=compact&border_color=7F1D1D&bg_color=0A0A0A&title_color=EF4444&text_color=E5E5E5" alt="Top Languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&border=7F1D1D&background=0A0A0A&ring=DC2626&fire=EF4444&currStreakLabel=EF4444&currStreakNum=FFFFFF&sideLabels=E5E5E5&sideNums=FFFFFF&dates=A3A3A3&stroke=7F1D1D" alt="Streak" />
+<img src="https://streak-stats.demolab.com?user=kishoreka15&border=7F1D1D&background=0A0A0A&ring=DC2626&fire=EF4444&currStreakLabel=EF4444&currStreakNum=FFFFFF&sideLabels=E5E5E5&sideNums=FFFFFF&dates=A3A3A3&stroke=7F1D1D" alt="Streak" />
 
 </div>
 
@@ -304,7 +304,7 @@ Working with datasets that feed production ML models, ensuring quality and consi
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=darkhub&no-frame=true&no-bg=true&margin-w=12&column=7" alt="Trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=kishoreka15&theme=darkhub&no-frame=true&no-bg=true&margin-w=12&column=7" alt="Trophies" />
 
 </div>
 
@@ -314,11 +314,11 @@ Working with datasets that feed production ML models, ensuring quality and consi
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=600&color=EF4444&center=true&vCenter=true&repeat=false&width=500&height=50&lines=Contribution+Activity" alt="Activity" />
 </div>
 
-
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kishoreka15&bg_color=0A0A0A&color=EF4444&line=DC2626&point=FFFFFF&area=true&area_color=7F1D1D&hide_border=true&radius=8" alt="Activity Graph" width="100%" />
-</div>
 
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kishoreka15&bg_color=0A0A0A&color=EF4444&line=DC2626&point=FFFFFF&area=true&area_color=7F1D1D&hide_border=true&radius=8" alt="Activity Graph" width="100%" />
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:DC2626,100:000000&height=3&section=header" width="100%" alt="divider" />
 
@@ -329,8 +329,8 @@ Working with datasets that feed production ML models, ensuring quality and consi
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake-dark.svg" />
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kishoreka15/kishoreka15/output/github-snake-dark.svg?v=2" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/kishoreka15/kishoreka15/output/github-snake.svg?v=2" width="100%" />
 </picture>
 
 </div>
@@ -362,34 +362,3 @@ Open To:
   - Data Analyst and Business Intelligence roles
   - Junior Data Science and ML opportunities
   - Collaboration on analytics projects
-```
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:DC2626,100:000000&height=3&section=header" width="100%" alt="divider" />
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=600&color=EF4444&center=true&vCenter=true&repeat=false&width=500&height=50&lines=Connect" alt="Connect" />
-</div>
-
-<div align="center">
-
-<a href="mailto:mkishore182005@gmail.com"><img src="https://img.shields.io/badge/Gmail-mkishore182005@gmail.com-DC2626?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A" alt="Gmail" /></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Kishore_M-B91C1C?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A" alt="LinkedIn" /></a>
-<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-Follow-EF4444?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A" alt="GitHub" /></a>
-<a href="https://YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/Portfolio-View_Work-991B1B?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A" alt="Portfolio" /></a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=EF4444&center=true&vCenter=true&width=720&lines=Data+tells+a+story.+I+make+sure+it+is+clean%2C+accurate%2C+and+heard" alt="Quote" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,55:7F1D1D,100:000000&height=160&section=footer&animation=twinkling" width="100%" alt="footer" />
-
-
-<h2>🐍 My GitHub Contribution Snake</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kishoreka15/kishoreka15/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kishoreka15/kishoreka15/output/github-snake.svg">
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/kishoreka15/kishoreka15/output/github-snake.svg">
-</picture>
-
-</div>
