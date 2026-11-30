@@ -1,30 +1,30 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:7C3AED,100:A855F7&height=240&section=header&text=Your%20Name&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%2FML%20Engineer%20%7C%20Full%20Stack%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:7F1D1D,100:DC2626&height=250&section=header&text=Kishore%20M&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Data%20Analyst%20%7C%20AI%2FML%20Data%20Specialist%20%7C%20Dashboard%20Developer&descSize=18&descAlignY=58&animation=twinkling" width="100%" alt="header" />
 
 <a href="https://github.com/YOUR_USERNAME">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&height=50&lines=Building+Scalable+Systems+%26+Intelligent+Products;AI%2FML+Engineering+%7C+Full+Stack+Development;Cloud-Native+Architecture+%7C+Product+Engineering;Turning+Complex+Problems+into+Elegant+Software" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=EF4444&center=true&vCenter=true&width=780&height=50&lines=Turning+Raw+Data+into+Decisions;Python+%7C+SQL+%7C+Power+BI+%7C+Tableau+%7C+Excel;Production+ML+Data+Quality+at+Dataclap;Building+Dashboards+That+Tell+the+Story" alt="Typing SVG" />
 </a>
 
 <br/>
 
-![B.Tech](https://img.shields.io/badge/B.Tech-Computer_Science_%26_Engineering-4F46E5?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=0D1117)
-![University](https://img.shields.io/badge/University-Your_University_Name-7C3AED?style=for-the-badge&logo=academia&logoColor=white&labelColor=0D1117)
-![CGPA](https://img.shields.io/badge/CGPA-9.0%2F10-8B5CF6?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=0D1117)
-![Location](https://img.shields.io/badge/Location-City%2C_Country-6366F1?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0D1117)
+![B.E.](https://img.shields.io/badge/B.E.-Computer_Science_%26_Engineering-DC2626?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=0A0A0A)
+![College](https://img.shields.io/badge/College-Sir_Isaac_Newton_College_of_Engineering-B91C1C?style=for-the-badge&logo=academia&logoColor=white&labelColor=0A0A0A)
+![CGPA](https://img.shields.io/badge/CGPA-7.3-EF4444?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=0A0A0A)
+![Location](https://img.shields.io/badge/Location-Coimbatore%2C_India-991B1B?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0A0A0A)
 
 <br/>
 
-<a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" /></a>
-<a href="mailto:your.email@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" /></a>
-<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-Follow-6366F1?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" /></a>
+<a href="https://YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/Portfolio-Visit-DC2626?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-B91C1C?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A" alt="LinkedIn" /></a>
+<a href="mailto:mkishore182005@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EF4444?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A" alt="Email" /></a>
+<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-Follow-991B1B?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A" alt="GitHub" /></a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=7C3AED&style=flat-square&labelColor=0D1117" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=flat-square&logo=github&color=6366F1&labelColor=0D1117" alt="Followers" />
-<img src="https://img.shields.io/github/stars/YOUR_USERNAME/YOUR_FLAGSHIP_REPO?label=Stars&style=flat-square&logo=github&color=8B5CF6&labelColor=0D1117" alt="Stars" />
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=DC2626&style=flat-square&labelColor=0A0A0A" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=flat-square&logo=github&color=B91C1C&labelColor=0A0A0A" alt="Followers" />
+<img src="https://img.shields.io/github/stars/YOUR_USERNAME?affiliations=OWNER&label=Stars&style=flat-square&logo=github&color=EF4444&labelColor=0A0A0A" alt="Stars" />
 
 </div>
 
@@ -34,22 +34,22 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/-Software_Engineering-4F46E5?style=flat-square&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/-AI%2FML_Systems-7C3AED?style=flat-square&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/-Full_Stack-8B5CF6?style=flat-square&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/-Cloud_Native-6366F1?style=flat-square&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/-Product_Engineering-A855F7?style=flat-square&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/-Data_Analytics-DC2626?style=flat-square&labelColor=0A0A0A" />
+<img src="https://img.shields.io/badge/-Business_Intelligence-B91C1C?style=flat-square&labelColor=0A0A0A" />
+<img src="https://img.shields.io/badge/-AI%2FML_Data-EF4444?style=flat-square&labelColor=0A0A0A" />
+<img src="https://img.shields.io/badge/-Python_Engineering-991B1B?style=flat-square&labelColor=0A0A0A" />
+<img src="https://img.shields.io/badge/-Product_Mindset-DC2626?style=flat-square&labelColor=0A0A0A" />
 
 </div>
 
 <br/>
 
-I am a **Software Engineer** with a strong foundation in data structures, distributed systems, and software architecture, focused on building production-grade applications that are reliable, scalable, and secure.
+I am an **entry-level Data Analyst** with hands-on experience in AI/ML data annotation, business dashboarding, and Python-based analytics. I currently work at **Dataclap**, where I help ensure data quality and consistency for datasets that feed production machine learning models.
 
-- **Software Engineering**: Clean architecture, system design, API design, testing strategy, and CI/CD-driven delivery with an emphasis on maintainability and performance.
-- **AI / ML**: End-to-end machine learning systems, from data pipelines and model training to inference services, LLM-powered applications, and retrieval-augmented generation.
-- **Full Stack Development**: Type-safe, responsive frontends paired with robust backend services, relational and NoSQL data layers, and cloud-native deployment.
-- **Product Engineering Mindset**: I treat engineering as a means to deliver measurable user and business impact, balancing technical depth with product thinking, ownership, and clear communication.
+- **Software Engineering Foundation**: B.E. in Computer Science and Engineering with solid fundamentals in Python and C++, structured problem solving, and clean, maintainable code.
+- **AI / ML**: Working knowledge of supervised and unsupervised learning with Scikit-learn, plus deep learning fundamentals (ANN, CNN, RNN, LSTM), backed by day-to-day exposure to real-world training data.
+- **Analytics and Full Stack Exposure**: SQL and MySQL for querying, Pandas and NumPy for analysis, Power BI, Tableau, and Excel for dashboards, and HTML/CSS frontends that connect ML models to user input.
+- **Product Engineering Mindset**: I focus on insights that support real decisions such as workforce planning, irrigation planning, and price prediction, with a detail-oriented and analytical approach.
 
 <details>
 <summary><b>Open To</b></summary>
@@ -58,10 +58,10 @@ I am a **Software Engineer** with a strong foundation in data structures, distri
 
 | Opportunity | Focus |
 |:--|:--|
-| Full-time roles | Software Engineer, AI/ML Engineer, Full Stack Engineer |
-| Internships | Software Engineering, Applied AI, Platform Engineering |
-| Open source | Developer tooling, ML infrastructure, and web platforms |
-| Collaboration | Research-driven products and technical writing |
+| Full-time roles | Data Analyst, Business Intelligence Analyst, Junior Data Scientist |
+| Internships | Data Analytics, Machine Learning, Data Engineering |
+| Data-centric roles | AI/ML data quality, annotation operations, and QA |
+| Collaboration | Dashboard projects, ML experiments, and open source learning |
 
 </details>
 
@@ -71,19 +71,28 @@ I am a **Software Engineer** with a strong foundation in data structures, distri
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py,java,cpp,c,js,ts,go,bash&theme=dark" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=py,cpp&theme=dark" alt="Languages" />
 
-**Frontend**
+**Data Analysis and Machine Learning**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css,vite,figma&theme=dark" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn&theme=dark" alt="Data Libraries" />
 
-**Backend & Databases**
+![Matplotlib](https://img.shields.io/badge/Matplotlib-DC2626?style=for-the-badge&logo=plotly&logoColor=white&labelColor=0A0A0A)
+![Seaborn](https://img.shields.io/badge/Seaborn-B91C1C?style=for-the-badge&logo=python&logoColor=white&labelColor=0A0A0A)
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,spring,graphql,postgres,mysql,mongodb,redis,firebase&theme=dark" alt="Backend and Databases" />
+**Visualization and Business Intelligence**
 
-**Cloud, DevOps & Tooling**
+![Power BI](https://img.shields.io/badge/Power_BI-DC2626?style=for-the-badge&logo=powerbi&logoColor=white&labelColor=0A0A0A)
+![Tableau](https://img.shields.io/badge/Tableau-B91C1C?style=for-the-badge&logo=tableau&logoColor=white&labelColor=0A0A0A)
+![Excel](https://img.shields.io/badge/Excel-EF4444?style=for-the-badge&logo=microsoftexcel&logoColor=white&labelColor=0A0A0A)
 
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,githubactions,jenkins,nginx,linux,git,github,postman,vscode,vercel&theme=dark" alt="Cloud DevOps and Tooling" />
+**Databases and Frontend**
+
+<img src="https://skillicons.dev/icons?i=mysql,html,css&theme=dark" alt="Databases and Frontend" />
+
+**Tooling**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tooling" />
 
 ---
 
@@ -91,75 +100,95 @@ I am a **Software Engineer** with a strong foundation in data structures, distri
 
 | Domain | Proficiency | Details |
 |:--|:--|:--|
-| Machine Learning | ![Advanced](https://img.shields.io/badge/Advanced-7C3AED?style=flat-square&labelColor=0D1117) | Supervised and unsupervised learning, feature engineering, model evaluation, hyperparameter optimization, scikit-learn, XGBoost |
-| Deep Learning | ![Advanced](https://img.shields.io/badge/Advanced-7C3AED?style=flat-square&labelColor=0D1117) | CNNs, RNNs, Transformers, transfer learning, PyTorch, TensorFlow, Keras |
-| Natural Language Processing | ![Advanced](https://img.shields.io/badge/Advanced-7C3AED?style=flat-square&labelColor=0D1117) | Text classification, embeddings, summarization, NER, Hugging Face Transformers |
-| Generative AI & LLMs | ![Advanced](https://img.shields.io/badge/Advanced-7C3AED?style=flat-square&labelColor=0D1117) | Prompt engineering, RAG pipelines, vector databases, LangChain, fine-tuning workflows |
-| Computer Vision | ![Intermediate](https://img.shields.io/badge/Intermediate-6366F1?style=flat-square&labelColor=0D1117) | Object detection, image classification, OpenCV, YOLO |
-| MLOps | ![Intermediate](https://img.shields.io/badge/Intermediate-6366F1?style=flat-square&labelColor=0D1117) | Model serving, experiment tracking, containerized inference, CI/CD for ML, MLflow |
-| Data Engineering | ![Intermediate](https://img.shields.io/badge/Intermediate-6366F1?style=flat-square&labelColor=0D1117) | ETL pipelines, data validation, Pandas, NumPy, SQL, batch and streaming workflows |
+| Data Annotation and Labeling | ![Professional](https://img.shields.io/badge/Professional-DC2626?style=flat-square&labelColor=0A0A0A) | Labeling AI/ML training datasets, following project guidelines and quality standards, reviewing and validating annotated data |
+| Machine Learning | ![Intermediate](https://img.shields.io/badge/Intermediate-B91C1C?style=flat-square&labelColor=0A0A0A) | Supervised and unsupervised learning, Decision Tree, Random Forest, Logistic Regression, Scikit-learn |
+| Data Preprocessing and Feature Engineering | ![Intermediate](https://img.shields.io/badge/Intermediate-B91C1C?style=flat-square&labelColor=0A0A0A) | Cleaning, transformation, encoding, feature creation, Pandas, NumPy |
+| Model Evaluation | ![Intermediate](https://img.shields.io/badge/Intermediate-B91C1C?style=flat-square&labelColor=0A0A0A) | Model comparison, metrics-driven evaluation, end-to-end house price prediction pipeline |
+| Deep Learning | ![Foundational](https://img.shields.io/badge/Foundational-991B1B?style=flat-square&labelColor=0A0A0A) | ANN, CNN, RNN, LSTM fundamentals |
+| Data Visualization | ![Intermediate](https://img.shields.io/badge/Intermediate-B91C1C?style=flat-square&labelColor=0A0A0A) | Power BI, Tableau, Excel dashboards, Matplotlib, Seaborn |
+| Querying and Databases | ![Intermediate](https://img.shields.io/badge/Intermediate-B91C1C?style=flat-square&labelColor=0A0A0A) | SQL and MySQL for extraction, filtering, aggregation, and analysis |
 
 ---
 
 ## Featured Projects
 
 <details open>
-<summary><b>Project One: AI-Powered Document Intelligence Platform</b></summary>
+<summary><b>HR Data Analysis Dashboard</b></summary>
 
 <br/>
 
-A production-grade retrieval-augmented generation platform that lets teams query large document collections in natural language with grounded, cited answers.
+An interactive Excel dashboard that analyzes employee performance, attrition, and salary trends to support workforce planning.
 
 | | |
 |:--|:--|
-| **Stack** | Python, FastAPI, React, TypeScript, PostgreSQL, Redis, Vector DB, Docker, AWS |
-| **Scale** | 100K+ documents indexed, 1K+ concurrent users |
-| **Performance** | Sub-second retrieval, p95 latency under 800 ms, 35% faster via caching and batching |
-| **Security** | JWT authentication, role-based access control, encrypted storage, audit logging |
-| **Impact** | Reduced manual document search time by over 60% |
-| **Repository** | [github.com/YOUR_USERNAME/document-intelligence](https://github.com/YOUR_USERNAME/document-intelligence) |
+| **Stack** | Microsoft Excel, Pivot Tables, Charts, Slicers |
+| **Scale** | Multi-dimensional HR dataset covering performance, attrition, and salary |
+| **Performance** | Interactive filtering with slicers and dynamic pivot-driven views |
+| **Security** | Structured and validated source data with consistent field definitions |
+| **Impact** | KPI tracking views used to support workforce planning decisions |
+| **Repository** | [github.com/YOUR_USERNAME/hr-data-analysis-dashboard](https://github.com/YOUR_USERNAME/hr-data-analysis-dashboard) |
 
-Designed an asynchronous ingestion pipeline with chunking, embedding, and hybrid search, paired with a reranking layer to improve answer relevance. The system is containerized, observable, and deployed through automated CI/CD pipelines.
+Built a decision-ready dashboard that turns raw HR records into clear KPIs, letting stakeholders explore attrition drivers, salary distribution, and performance patterns without writing a single formula.
 
 </details>
 
 <details>
-<summary><b>Project Two: Real-Time Collaboration Platform</b></summary>
+<summary><b>Smart Farming Crop Yield Dashboard</b></summary>
 
 <br/>
 
-A full-stack, real-time workspace supporting live editing, presence, and team messaging with an event-driven architecture.
+A Power BI dashboard that analyzes crop yield against rainfall, temperature, and soil moisture to guide crop selection and irrigation planning.
 
 | | |
 |:--|:--|
-| **Stack** | Next.js, Node.js, WebSockets, MongoDB, Redis, Kubernetes, GitHub Actions |
-| **Scale** | 10K+ active sessions, horizontally scalable services |
-| **Performance** | Under 100 ms message delivery, optimized rendering and state sync |
-| **Security** | OAuth 2.0, rate limiting, input validation, OWASP-aligned hardening |
-| **Impact** | Improved team collaboration throughput with a 99.9% uptime target |
-| **Repository** | [github.com/YOUR_USERNAME/realtime-workspace](https://github.com/YOUR_USERNAME/realtime-workspace) |
+| **Stack** | Power BI, DAX, Data Modeling |
+| **Scale** | Multi-factor agricultural dataset across environmental variables |
+| **Performance** | Interactive visuals with cross-filtering across yield and climate factors |
+| **Security** | Cleaned and standardized input data with consistent measures |
+| **Impact** | Surfaced insights to guide crop selection and irrigation planning |
+| **Repository** | [github.com/YOUR_USERNAME/smart-farming-dashboard](https://github.com/YOUR_USERNAME/smart-farming-dashboard) |
 
-Built on a modular service architecture with pub/sub messaging, conflict resolution for concurrent edits, and comprehensive integration testing to keep the platform dependable under load.
+Modeled the relationship between environmental conditions and crop output, presenting findings through clear visuals that make agronomic decisions easier to justify with data.
 
 </details>
 
 <details>
-<summary><b>Project Three: Predictive Analytics and MLOps Pipeline</b></summary>
+<summary><b>House Price Prediction</b></summary>
 
 <br/>
 
-An end-to-end machine learning pipeline covering data ingestion, training, validation, deployment, and monitoring for forecasting workloads.
+An end-to-end machine learning pipeline with an HTML/CSS frontend where users enter property details and receive a predicted price.
 
 | | |
 |:--|:--|
-| **Stack** | Python, PyTorch, scikit-learn, MLflow, Airflow, Docker, AWS |
-| **Scale** | Millions of records processed per training cycle |
-| **Performance** | 92% model accuracy, 40% reduction in training time through pipeline optimization |
-| **Security** | Secrets management, least-privilege IAM, versioned and auditable artifacts |
-| **Impact** | Enabled automated retraining and faster decision-making cycles |
-| **Repository** | [github.com/YOUR_USERNAME/mlops-pipeline](https://github.com/YOUR_USERNAME/mlops-pipeline) |
+| **Stack** | Python, NumPy, Pandas, Scikit-learn, HTML, CSS |
+| **Scale** | Tabular housing dataset with multiple engineered features |
+| **Performance** | Compared Decision Tree, Random Forest, and Logistic Regression to select the best performer |
+| **Security** | Input handling and validation between frontend and model backend |
+| **Impact** | Delivered a working, user-facing prediction application from data to deployment-ready interface |
+| **Repository** | [github.com/YOUR_USERNAME/house-price-prediction](https://github.com/YOUR_USERNAME/house-price-prediction) |
 
-Implemented reproducible experiments, automated validation gates, drift monitoring, and containerized model serving to ensure consistent, production-ready deployments.
+Covered preprocessing, feature engineering, model training, evaluation, and backend integration, then connected the trained model to a simple web interface for real-time user input.
+
+</details>
+
+<details>
+<summary><b>SINCET VR Learning: AR Visual AI Lab Assistant</b></summary>
+
+<br/>
+
+A VR/AR learning platform with AI-powered virtual lab assistance designed for engineering education.
+
+| | |
+|:--|:--|
+| **Stack** | AR/VR, AI-powered lab assistant, interactive 3D modules |
+| **Scale** | Multiple department lab modules |
+| **Performance** | Interactive AR features designed for hands-on virtual learning |
+| **Security** | Controlled lab environment with guided, structured interactions |
+| **Impact** | Made engineering lab practice more accessible through immersive learning |
+| **Repository** | [github.com/YOUR_USERNAME/sincet-vr-learning](https://github.com/YOUR_USERNAME/sincet-vr-learning) |
+
+Designed the platform concept and implemented interactive AR features across several department lab modules, combining immersive visuals with AI-driven assistance for students.
 
 </details>
 
@@ -167,43 +196,37 @@ Implemented reproducible experiments, automated validation gates, drift monitori
 
 ## Experience
 
-### Software Engineer Intern &nbsp;|&nbsp; Company Name
+### Data Annotation Specialist &nbsp;|&nbsp; Dataclap
 
-`Month YYYY – Month YYYY`
+`July 2026 – Present` &nbsp;·&nbsp; Coimbatore, India
 
-Contributed to production systems in a cross-functional engineering team, delivering features end to end from design through deployment while following code review, testing, and release best practices.
+Working directly with datasets that feed production machine learning models, ensuring data quality and consistency across the annotation pipeline.
 
-- Designed and shipped RESTful services and frontend features used by thousands of users
-- Optimized database queries and API performance, reducing average response time by 30%
-- Integrated machine learning models into backend services for real-time inference
-- Wrote unit and integration tests, raising coverage across critical modules
-- Automated build and deployment workflows using CI/CD pipelines
+- Perform data annotation and labeling for AI/ML training datasets, following project-specific guidelines and quality standards
+- Review and validate annotated data to maintain accuracy and consistency across the pipeline
+- Gain day-to-day exposure to real-world data quality issues in production ML workflows
 
-![Python](https://img.shields.io/badge/-Python-4F46E5?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/-React-6366F1?style=flat-square&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-7C3AED?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-8B5CF6?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-4F46E5?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-6366F1?style=flat-square&logo=amazonaws&logoColor=white)
+![Data Annotation](https://img.shields.io/badge/-Data_Annotation-DC2626?style=flat-square&logoColor=white)
+![Quality Assurance](https://img.shields.io/badge/-Quality_Assurance-B91C1C?style=flat-square&logoColor=white)
+![AI/ML Datasets](https://img.shields.io/badge/-AI%2FML_Datasets-EF4444?style=flat-square&logoColor=white)
+![Data Validation](https://img.shields.io/badge/-Data_Validation-991B1B?style=flat-square&logoColor=white)
 
 <br/>
 
-### AI/ML Engineer Intern &nbsp;|&nbsp; Company Name
+### Data Science Intern &nbsp;|&nbsp; Pantech eLearning Pvt. Ltd.
 
-`Month YYYY – Month YYYY`
+`June 2025 – August 2025` &nbsp;·&nbsp; Chennai, India
 
-Worked on applied machine learning initiatives, building and evaluating models and delivering them as reliable, scalable services.
+Completed a 32-day internship covering Python, NumPy, Pandas, and core machine learning algorithms, applying them to an end-to-end project.
 
-- Developed and fine-tuned NLP and deep learning models, improving accuracy by 15%
-- Built data pipelines for preprocessing, validation, and feature engineering
-- Deployed containerized inference APIs with monitoring and versioning
-- Documented experiments and presented findings to engineering stakeholders
+- Covered Python, NumPy, Pandas, and ML algorithms including Decision Tree, Random Forest, and Logistic Regression
+- Built a House Price Prediction model in Scikit-learn spanning data preprocessing, feature engineering, and model evaluation
+- Practiced the full workflow from raw data to a validated, evaluated model
 
-![PyTorch](https://img.shields.io/badge/-PyTorch-7C3AED?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-8B5CF6?style=flat-square&logo=tensorflow&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-4F46E5?style=flat-square&logo=fastapi&logoColor=white)
-![MLflow](https://img.shields.io/badge/-MLflow-6366F1?style=flat-square&logo=mlflow&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-7C3AED?style=flat-square&logo=pandas&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-DC2626?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/-NumPy-B91C1C?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/-Pandas-EF4444?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/-Scikit--learn-991B1B?style=flat-square&logo=scikitlearn&logoColor=white)
 
 ---
 
@@ -213,12 +236,12 @@ Worked on applied machine learning initiatives, building and evaluating models a
 
 | Recognition | Details |
 |:--|:--|
-| **Hackathon Winner** | First place among 500+ teams for an AI-driven solution built in 36 hours |
-| **Competitive Programming** | 1,000+ problems solved across LeetCode, GeeksforGeeks, HackerRank, and CodeChef |
-| **LeetCode Rating** | Top percentile global ranking with a Knight or equivalent badge |
-| **Academic Excellence** | University rank holder with a consistently high CGPA |
-| **Open Source** | Merged contributions to community projects and developer tooling |
-| **Technical Leadership** | Led a team of engineers on a flagship project and conducted peer workshops |
+| **SkillRack: Python 3.x** | Completed the 100 Challenges track, September 2025 |
+| **SkillRack: SQL** | Earned the Basic (Standard) certification, September 2025 |
+| **SkillRack: Kickstart** | Cleared Code Solution Level 2, September 2025 |
+| **SkillRack: Medals** | 100 Bronze Medals, September 2025 |
+| **Poster Making Competition** | 2nd Place, Sir Isaac Newton College of Engineering and Technology |
+| **Paper Presentation** | Presented at ZAVTRA 2K25, a national-level technical symposium at Annai College of Engineering and Technology, April 2025 |
 
 </div>
 
@@ -226,25 +249,22 @@ Worked on applied machine learning initiatives, building and evaluating models a
 
 ## Certifications
 
-**AWS**
+**IBM**
 
-![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-4F46E5?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=0D1117)
-![AWS Solutions Architect](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-7C3AED?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=0D1117)
+![IBM Python](https://img.shields.io/badge/IBM-Python_101_for_Data_Science-DC2626?style=for-the-badge&logo=ibm&logoColor=white&labelColor=0A0A0A)
 
-**Oracle**
+**IDM TechPark**
 
-![Oracle Cloud](https://img.shields.io/badge/Oracle-Cloud_Infrastructure_Foundations-6366F1?style=for-the-badge&logo=oracle&logoColor=white&labelColor=0D1117)
-![Oracle Java](https://img.shields.io/badge/Oracle-Java_SE_Certified-8B5CF6?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=0D1117)
+![IDM Data Analysis](https://img.shields.io/badge/IDM_TechPark-Data_Analysis_with_Machine_Learning-B91C1C?style=for-the-badge&logo=databricks&logoColor=white&labelColor=0A0A0A)
 
-**NPTEL**
+**Great Learning**
 
-![NPTEL DSA](https://img.shields.io/badge/NPTEL-Data_Structures_%26_Algorithms-4F46E5?style=for-the-badge&logoColor=white&labelColor=0D1117)
-![NPTEL ML](https://img.shields.io/badge/NPTEL-Machine_Learning-7C3AED?style=for-the-badge&logoColor=white&labelColor=0D1117)
+![Great Learning Excel](https://img.shields.io/badge/Great_Learning-Excel_for_Beginners-EF4444?style=for-the-badge&logo=microsoftexcel&logoColor=white&labelColor=0A0A0A)
 
-**Cisco**
+**SkillRack**
 
-![Cisco Networking](https://img.shields.io/badge/Cisco-Networking_Essentials-6366F1?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0D1117)
-![Cisco Cybersecurity](https://img.shields.io/badge/Cisco-Cybersecurity_Essentials-8B5CF6?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0D1117)
+![SkillRack Python](https://img.shields.io/badge/SkillRack-Python_3.x_100_Challenges-991B1B?style=for-the-badge&logo=python&logoColor=white&labelColor=0A0A0A)
+![SkillRack SQL](https://img.shields.io/badge/SkillRack-SQL_Basic-DC2626?style=for-the-badge&logo=mysql&logoColor=white&labelColor=0A0A0A)
 
 ---
 
@@ -252,10 +272,10 @@ Worked on applied machine learning initiatives, building and evaluating models a
 
 <div align="center">
 
-<a href="https://leetcode.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/LeetCode-YOUR_USERNAME-4F46E5?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0D1117" alt="LeetCode" /></a>
-<a href="https://www.geeksforgeeks.org/user/YOUR_USERNAME"><img src="https://img.shields.io/badge/GeeksforGeeks-YOUR_USERNAME-7C3AED?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=0D1117" alt="GeeksforGeeks" /></a>
-<a href="https://www.hackerrank.com/profile/YOUR_USERNAME"><img src="https://img.shields.io/badge/HackerRank-YOUR_USERNAME-6366F1?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=0D1117" alt="HackerRank" /></a>
-<a href="https://www.codechef.com/users/YOUR_USERNAME"><img src="https://img.shields.io/badge/CodeChef-YOUR_USERNAME-8B5CF6?style=for-the-badge&logo=codechef&logoColor=white&labelColor=0D1117" alt="CodeChef" /></a>
+<a href="https://leetcode.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/LeetCode-YOUR_USERNAME-DC2626?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0A0A0A" alt="LeetCode" /></a>
+<a href="https://www.geeksforgeeks.org/user/YOUR_USERNAME"><img src="https://img.shields.io/badge/GeeksforGeeks-YOUR_USERNAME-B91C1C?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=0A0A0A" alt="GeeksforGeeks" /></a>
+<a href="https://www.hackerrank.com/profile/YOUR_USERNAME"><img src="https://img.shields.io/badge/HackerRank-YOUR_USERNAME-EF4444?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=0A0A0A" alt="HackerRank" /></a>
+<a href="https://www.codechef.com/users/YOUR_USERNAME"><img src="https://img.shields.io/badge/CodeChef-YOUR_USERNAME-991B1B?style=for-the-badge&logo=codechef&logoColor=white&labelColor=0A0A0A" alt="CodeChef" /></a>
 
 </div>
 
@@ -265,12 +285,12 @@ Worked on applied machine learning initiatives, building and evaluating models a
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&ring_color=7C3AED&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" alt="Top Languages" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=false&border_color=7F1D1D&bg_color=0A0A0A&title_color=EF4444&icon_color=DC2626&text_color=E5E5E5&ring_color=DC2626&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=false&border_color=7F1D1D&bg_color=0A0A0A&title_color=EF4444&text_color=E5E5E5&langs_count=8" alt="Top Languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&currStreakNum=C9D1D9&sideLabels=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=false&border=7F1D1D&background=0A0A0A&ring=DC2626&fire=EF4444&currStreakLabel=EF4444&currStreakNum=FFFFFF&sideLabels=E5E5E5&sideNums=FFFFFF&dates=A3A3A3&stroke=7F1D1D" alt="GitHub Streak" />
 
 </div>
 
@@ -280,7 +300,7 @@ Worked on applied machine learning initiatives, building and evaluating models a
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=onedark&no-frame=true&no-bg=true&margin-w=12&column=7" alt="GitHub Trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=darkhub&no-frame=true&no-bg=true&margin-w=12&column=7" alt="GitHub Trophies" />
 
 </div>
 
@@ -290,7 +310,7 @@ Worked on applied machine learning initiatives, building and evaluating models a
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0D1117&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&area_color=7C3AED&hide_border=true&radius=8" alt="Contribution Graph" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0A0A0A&color=EF4444&line=DC2626&point=FFFFFF&area=true&area_color=7F1D1D&hide_border=true&radius=8" alt="Contribution Graph" width="100%" />
 
 </div>
 
@@ -310,24 +330,25 @@ Worked on applied machine learning initiatives, building and evaluating models a
 
 ```yaml
 Learning:
-  - Distributed systems and large-scale system design
-  - Advanced LLM architectures and agentic workflows
-  - Kubernetes and cloud-native platform engineering
+  - Data Analysis with Machine Learning
+  - Advanced SQL and query optimization
+  - Power BI and Tableau for enterprise dashboards
+  - Deep learning (ANN, CNN, RNN, LSTM)
 
 Building:
-  - AI-powered developer productivity tools
-  - Scalable full stack products with production-grade observability
-  - Open source contributions in ML infrastructure
+  - Interactive business dashboards
+  - End-to-end ML pipelines with Scikit-learn
+  - Python-based analytics projects
 
 Exploring:
-  - Retrieval-augmented generation at scale
-  - Model optimization and efficient inference
-  - Rust and systems-level programming
+  - Data quality frameworks for production ML datasets
+  - Feature engineering and model evaluation techniques
+  - Storytelling with data
 
 Open To:
-  - Software Engineer, AI/ML Engineer, and Full Stack roles
-  - Open source collaboration
-  - Technical mentorship and research projects
+  - Data Analyst and Business Intelligence roles
+  - Junior Data Science and ML opportunities
+  - Collaboration on analytics and open source projects
 ```
 
 ---
@@ -336,10 +357,10 @@ Open To:
 
 <div align="center">
 
-<a href="mailto:your.email@gmail.com"><img src="https://img.shields.io/badge/Gmail-your.email@gmail.com-4F46E5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Gmail" /></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Your_Name-6366F1?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" /></a>
-<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-YOUR_USERNAME-7C3AED?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" /></a>
-<a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-your--portfolio.com-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio" /></a>
+<a href="mailto:mkishore182005@gmail.com"><img src="https://img.shields.io/badge/Gmail-mkishore182005@gmail.com-DC2626?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A" alt="Gmail" /></a>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Kishore_M-B91C1C?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A" alt="LinkedIn" /></a>
+<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-YOUR_USERNAME-EF4444?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A" alt="GitHub" /></a>
+<a href="https://YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/Portfolio-View_Work-991B1B?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A" alt="Portfolio" /></a>
 
 </div>
 
@@ -347,8 +368,8 @@ Open To:
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Great+software+is+built+with+curiosity%2C+discipline%2C+and+craft" alt="Quote" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=EF4444&center=true&vCenter=true&width=720&lines=Data+tells+a+story.+I+make+sure+it+is+clean%2C+accurate%2C+and+heard" alt="Quote" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:7C3AED,100:A855F7&height=140&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,55:7F1D1D,100:000000&height=150&section=footer&animation=twinkling" width="100%" alt="footer" />
 
 </div>
