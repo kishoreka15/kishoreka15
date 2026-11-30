@@ -383,4 +383,13 @@ Open To:
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,55:7F1D1D,100:000000&height=160&section=footer&animation=twinkling" width="100%" alt="footer" />
 
+
+<h2>🐍 My GitHub Contribution Snake</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kishoreka15/kishoreka15/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kishoreka15/kishoreka15/output/github-snake.svg">
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/kishoreka15/kishoreka15/output/github-snake.svg">
+</picture>
+
 </div>
